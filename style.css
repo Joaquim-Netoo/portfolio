@@ -1,0 +1,259 @@
+/* Configuração geral da página */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+
+/* Cabeçalho */
+
+header {
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 50px 20px 35px;
+}
+
+
+/* Imagem de perfil */
+
+header img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #38bdf8;
+    margin-bottom: 15px;
+}
+
+
+/* Títulos */
+
+h1 {
+    margin: 10px 0;
+    font-size: 36px;
+}
+
+h2 {
+    color: #0f172a;
+    font-size: 25px;
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #38bdf8;
+}
+
+
+/* Classe CSS */
+
+.destaque {
+    color: #38bdf8;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+/* Parágrafos */
+
+p {
+    font-size: 16px;
+}
+
+
+/* Links */
+
+a {
+    color: #0284c7;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #0369a1;
+    text-decoration: underline;
+}
+
+
+/* Links das redes sociais */
+
+.redes {
+    margin-top: 20px;
+}
+
+.redes a {
+    display: inline-block;
+    background-color: #38bdf8;
+    color: #0f172a;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 6px;
+}
+
+.redes a:hover {
+    background-color: white;
+    text-decoration: none;
+}
+
+
+/* Menu de navegação */
+
+nav {
+    background-color: white;
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #cbd5e1;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin: 8px 15px;
+}
+
+nav a {
+    color: #334155;
+}
+
+nav a:hover {
+    color: #0284c7;
+}
+
+
+/* Conteúdo principal */
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+
+/* Seções */
+
+section {
+    background-color: white;
+    margin: 25px 0;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Estilização utilizando ID */
+
+#sobre {
+    border-left: 6px solid #38bdf8;
+}
+
+
+/* Listas */
+
+ul {
+    padding-left: 25px;
+}
+
+section li {
+    margin-bottom: 8px;
+}
+
+
+/* Habilidades em formato mais organizado */
+
+#habilidades ul {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+}
+
+#habilidades li {
+    background-color: #e0f2fe;
+    padding: 12px;
+    text-align: center;
+    border-radius: 6px;
+    font-weight: bold;
+    border: 1px solid #bae6fd;
+}
+
+
+/* Tabela */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th,
+td {
+    border: 1px solid #cbd5e1;
+    padding: 14px;
+    text-align: left;
+}
+
+th {
+    background-color: #0f172a;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+
+/* Rodapé */
+
+footer {
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 0;
+}
+
+
+/* Responsividade para celular */
+
+@media (max-width: 700px) {
+
+    h1 {
+        font-size: 28px;
+    }
+
+    nav li {
+        display: block;
+        margin: 10px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    #habilidades ul {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        font-size: 14px;
+    }
+}
